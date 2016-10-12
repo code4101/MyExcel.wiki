@@ -6,5 +6,10 @@ Sub GetUsedRange(st As Worksheet, ByRef n As Long, ByRef m As Long)
     n = rng.Rows.Count
     m = rng.Columns.Count
 End Sub
+```
 
+
+隐藏行列的方法
+```vb
+Columns(j).Hidden = True
 ```
