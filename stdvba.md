@@ -6,6 +6,15 @@ Sub GetUsedRange(st As Worksheet, ByRef n As Long, ByRef m As Long)
     n = rng.Rows.Count
     m = rng.Columns.Count
 End Sub
+
+Sub 设置超链接(cel As Range, ByVal link As String, Optional ByVal disp As String = "")
+    Dim st As Worksheet
+    Set st = cel.Parent
+    If disp = "" Then disp = cel.Value
+    st.Hyperlinks.Add anchor:=cel, Address:= _
+        link, TextToDisplay:=disp
+    
+End Sub
 ```
 
 
