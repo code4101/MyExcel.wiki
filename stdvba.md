@@ -7,6 +7,7 @@ Sub GetUsedRange(st As Worksheet, ByRef n As Long, ByRef m As Long)
     m = rng.Columns.Count
 End Sub
 
+'可参考：http://blog.csdn.net/zutsoft/article/details/45727609
 Sub 设置超链接(cel As Range, ByVal link As String, Optional ByVal disp As String = "")
     Dim st As Worksheet
     Set st = cel.Parent
