@@ -10,7 +10,7 @@ End Sub
 Sub 设置超链接(cel As Range, ByVal link As String, Optional ByVal disp As String = "")
     Dim st As Worksheet
     Set st = cel.Parent
-    If disp = "" Then disp = cel.Value
+    If disp = "" Then disp = cel.Text
     st.Hyperlinks.Add anchor:=cel, Address:= _
         link, TextToDisplay:=disp
     
